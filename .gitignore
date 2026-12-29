@@ -1,0 +1,8 @@
+/build/
+*.img
+*.gz
+*.deb
+*.log
+*.key
+*unlock*
+.env
